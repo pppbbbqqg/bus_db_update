@@ -2,28 +2,28 @@
   "manifestVersion": 2,
   "appId": "seoul",
   "regionCode": "seoul",
-  "version": 26112002,
+  "version": 26121001,
   "schemaVersion": 1,
   "minAppBuild": 8,
-  "createdAt": "2026-11-20T01:32:29.183527Z",
+  "createdAt": "2026-12-10T01:03:52.259474Z",
   "files": [
     {
       "fileName": "gyeonggi_bus.db",
       "role": "secondary",
       "regionCode": "gyeonggi",
       "schemaVersion": 3,
-      "sizeBytes": 77656064,
-      "sha256": "8042edd6c7d68db2edb6d3d180e30fe98ddcd6cabd3ea954be45342a857f0e59",
-      "url": "https://github.com/pppbbbqqg/bus_db_update/releases/download/seoul-26112002/gyeonggi_bus.db"
+      "sizeBytes": 77627392,
+      "sha256": "9d3f4e111b9fc1dd1738e25cb9f72ca11d09a7ee56ba8fcc37719cca7b7395b7",
+      "url": "https://github.com/pppbbbqqg/bus_db_update/releases/download/seoul-26121001/gyeonggi_bus.db"
     },
     {
       "fileName": "seoul_bus.db",
       "role": "primary",
       "regionCode": "seoul",
       "schemaVersion": 3,
-      "sizeBytes": 41787392,
-      "sha256": "bfe14b0eaecab81030d3a508bae05e8dc4c1eef23d30808e5e884d192fdf7181",
-      "url": "https://github.com/pppbbbqqg/bus_db_update/releases/download/seoul-26112002/seoul_bus.db"
+      "sizeBytes": 41795584,
+      "sha256": "830fbbe6de33e594634080717cb7a3a94ef8ff266729209698b6e2db394a9ac5",
+      "url": "https://github.com/pppbbbqqg/bus_db_update/releases/download/seoul-26121001/seoul_bus.db"
     },
     {
       "fileName": "metro_link.db",
@@ -32,12 +32,12 @@
       "hostProvider": "SE",
       "guestProvider": "GG",
       "sizeBytes": 19456000,
-      "sha256": "23998bf1fb0f774098d0bd972ed9ccae28ae3f7dc36954dc09643aed99482322",
+      "sha256": "8bdc8165b72b9f30d904d87e814414cb43a95fcc404f4d9a771d83b6425f4ebf",
       "sourceSha256": {
-        "gyeonggi_bus.db": "8042edd6c7d68db2edb6d3d180e30fe98ddcd6cabd3ea954be45342a857f0e59",
-        "seoul_bus.db": "bfe14b0eaecab81030d3a508bae05e8dc4c1eef23d30808e5e884d192fdf7181"
+        "gyeonggi_bus.db": "9d3f4e111b9fc1dd1738e25cb9f72ca11d09a7ee56ba8fcc37719cca7b7395b7",
+        "seoul_bus.db": "830fbbe6de33e594634080717cb7a3a94ef8ff266729209698b6e2db394a9ac5"
       },
-      "url": "https://github.com/pppbbbqqg/bus_db_update/releases/download/seoul-26112002/metro_link.db"
+      "url": "https://github.com/pppbbbqqg/bus_db_update/releases/download/seoul-26121001/metro_link.db"
     }
   ]
 }
