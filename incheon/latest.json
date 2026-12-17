@@ -3,11 +3,11 @@
   "appId": "incheon",
   "fileName": "incheon_bus.db",
   "regionCode": "incheon",
-  "version": 26110906,
+  "version": 26121802,
   "schemaVersion": 2,
   "minAppBuild": 45,
-  "createdAt": "2026-11-09T02:37:00.444352Z",
-  "sizeBytes": 7983104,
-  "sha256": "833e806ca3ece0e9931b9f8aa29f9b52120161c76ef4292bbb9b86d27e4e9239",
-  "url": "https://github.com/pppbbbqqg/bus_db_update/releases/download/incheon-26110906/incheon_bus.db"
+  "createdAt": "2026-12-17T22:10:07.929537Z",
+  "sizeBytes": 7987200,
+  "sha256": "e7e9e0470d642a75aacff05993e48ca7609387046bddb8e05ee380a54f012c21",
+  "url": "https://github.com/pppbbbqqg/bus_db_update/releases/download/incheon-26121802/incheon_bus.db"
 }
