@@ -3,11 +3,11 @@
   "appId": "gwangju",
   "fileName": "gwangju_bus.db",
   "regionCode": "gwangju",
-  "version": 26121801,
+  "version": 26122301,
   "schemaVersion": 1,
   "minAppBuild": 42,
-  "createdAt": "2026-12-18T04:54:03.601280Z",
+  "createdAt": "2026-12-23T06:02:57.546742Z",
   "sizeBytes": 3182592,
-  "sha256": "739bbbc049b8ac0c85c2ecab81a9bdb52ed0e3c140098cc1d0802fa7e3727ae9",
-  "url": "https://github.com/pppbbbqqg/bus_db_update/releases/download/gwangju-26121801/gwangju_bus.db"
+  "sha256": "b281e3b0264195e3b6c3872cd2e45ae6e24314ae820688622b9f3c291341f966",
+  "url": "https://github.com/pppbbbqqg/bus_db_update/releases/download/gwangju-26122301/gwangju_bus.db"
 }
