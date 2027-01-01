@@ -3,11 +3,11 @@
   "appId": "ulsan",
   "fileName": "ulsan_bus.db",
   "regionCode": "ulsan",
-  "version": 26120801,
+  "version": 27010101,
   "schemaVersion": 2,
   "minAppBuild": 17,
-  "createdAt": "2026-12-08T08:19:38.296906Z",
-  "sizeBytes": 5423104,
-  "sha256": "11664304458a503d54ed52e9eb43239c0c6fa4f294c7e60481d3372024662f4b",
-  "url": "https://github.com/pppbbbqqg/bus_db_update/releases/download/ulsan-26120801/ulsan_bus.db"
+  "createdAt": "2027-01-01T13:34:02.280578Z",
+  "sizeBytes": 5419008,
+  "sha256": "84ad73f34c0fc155150413d54e9b63ad0cbff905fcf0b36a5990c2f46acc0b5d",
+  "url": "https://github.com/pppbbbqqg/bus_db_update/releases/download/ulsan-27010101/ulsan_bus.db"
 }
